@@ -135,6 +135,28 @@
       padding-top: 3.5rem;
       padding-bottom: 2rem;
       border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 2.2rem;
+    }
+
+    .hero-content {
+      flex: 1;
+    }
+
+    .hero-photo {
+      flex-shrink: 0;
+    }
+
+    .hero-photo img {
+      width: 190px;
+      height: 240px;
+      object-fit: cover;
+      object-position: center 20%;
+      border-radius: 14px;
+      border: 2px solid var(--accent);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
     .status-pill {
@@ -320,7 +342,15 @@
       font-size: 0.88rem;
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 720px) {
+      .hero {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+      }
+      .hero-photo img {
+        width: 140px;
+        height: 175px;
+      }
       .nav-wrap {
         flex-direction: column;
         align-items: flex-start;
@@ -347,27 +377,32 @@
 
   <main>
     <section class="hero" id="top">
-      <div class="status-pill">
-        <span class="status-dot"></span>
-        Recherche alternance (apprentissage) 2 ans — Septembre 2027
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Recherche alternance (apprentissage) 2 ans — Septembre 2027
+        </div>
+        <h1>Alexian PÊCHER</h1>
+        <p class="subtitle">
+          Étudiant en 1re année de <strong>B.U.T. Génie Électrique et Informatique Industrielle (GEII)</strong> à l'IUT de Poitiers.
+          Orientation terrain en <strong>robotique, systèmes embarqués, R&amp;D / essais automobiles et automatisme industriel</strong>.
+        </p>
+        <div class="hero-meta">
+          <span>Poitiers, France</span>
+          <span>·</span>
+          <span>Permis B + véhicule personnel</span>
+          <span>·</span>
+          <span>Projet professionnel : Ingénieur robotique / systèmes embarqués / R&amp;D automobile</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">Télécharger mon CV (PDF)</a>
+          <a class="btn" href="https://github.com/algothmog" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="mailto:alexian.pecher@etu.univ-poitiers.fr">Me contacter</a>
+        </div>
       </div>
-      <h1>Alexian PÊCHER</h1>
-      <p class="subtitle">
-        Étudiant en 1re année de <strong>B.U.T. Génie Électrique et Informatique Industrielle (GEII)</strong> à l'IUT de Poitiers.
-        Orientation terrain en <strong>robotique, systèmes embarqués, R&amp;D / essais automobiles et automatisme industriel</strong>.
-      </p>
-      <div class="hero-meta">
-        <span>Poitiers, France</span>
-        <span>·</span>
-        <span>Permis B + véhicule personnel</span>
-        <span>·</span>
-        <span>Projet professionnel : Ingénieur robotique / systèmes embarqués / R&amp;D automobile</span>
-      </div>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">Télécharger mon CV (PDF)</a>
-        <a class="btn" href="https://github.com/algothmog" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="mailto:alexian.pecher@etu.univ-poitiers.fr">Me contacter</a>
+      <div class="hero-photo">
+        <img src="./photo_alexian.jpg" alt="Alexian PÊCHER">
       </div>
     </section>
 
@@ -481,19 +516,19 @@
         <div class="card">
           <h3>Électronique &amp; CAO</h3>
           <ul>
-            <li><strong>Routage PCB :</strong> schémas électroniques, création d'empreintes et routage double face sous Altium Designer.</li>
-            <li><strong>Bases :</strong> électronique analogique, numérique et logique.</li>
-            <li><strong>Câblage :</strong> soudure de composants électroniques (brasage traversant, cartes et faisceaux).</li>
+            <li><strong>Routage PCB :</strong> saisie de schémas électroniques, création d'empreintes et routage double face sous Altium Designer.</li>
+            <li><strong>Logique programmable :</strong> Quartus II, FPGA Logique.</li>
+            <li><strong>Bases &amp; câblage :</strong> électronique analogique/numérique/logique, soudure de composants (brasage traversant, cartes et faisceaux).</li>
           </ul>
         </div>
 
         <div class="card">
           <h3>Électrotechnique, Énergie &amp; Automatisme</h3>
           <ul>
+            <li><strong>Automatisme industriel</strong> <em>(en cours d'acquisition)</em> : Control Expert, Grafcet, Langage Ladder, notions de commande, diagnostic et maintenance.</li>
             <li><strong>Réseaux électriques :</strong> systèmes monophasés et triphasés sinusoïdaux.</li>
             <li><strong>Diagnostics &amp; sécurité :</strong> tests et mesures sur armoires industrielles (multimètre, ohmmètre, oscilloscope), normes NF C 15-100 et NF C 18-510.</li>
             <li><strong>Habilitation électrique :</strong> formation à l'habilitation <strong>B1V</strong> (habilitable).</li>
-            <li><strong>Automatisme industriel</strong> <em>(en cours d'acquisition)</em> : notions de commande, diagnostic et maintenance d'équipements automatisés.</li>
           </ul>
         </div>
 
@@ -584,14 +619,14 @@
       <div class="card">
         <div class="grid-2">
           <div>
-            <p><strong>Email universitaire :</strong> <a href="mailto:alexian.pecher@etu.univ-poitiers.fr">alexian.pecher@etu.univ-poitiers.fr</a></p>
-            <p><strong>Email personnel :</strong> <a href="mailto:alexian.pecher@gmail.com">alexian.pecher@gmail.com</a></p>
-            <p><strong>Téléphone :</strong> 07 68 66 36 50</p>
+            <p><strong>Email :</strong> <a href="mailto:alexian.pecher@etu.univ-poitiers.fr">alexian.pecher@etu.univ-poitiers.fr</a></p>
+            <p><strong>Localisation :</strong> Poitiers, France</p>
+            <p><strong>Mobilité :</strong> Permis B + véhicule personnel</p>
           </div>
           <div>
-            <p><strong>Localisation :</strong> 76B rue de la Gibauderie, 86000 Poitiers</p>
-            <p><strong>Mobilité :</strong> Permis B + véhicule personnel</p>
-            <p><strong>Liens :</strong> <a href="https://github.com/algothmog" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">LinkedIn</a> · <a href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">CV (PDF)</a></p>
+            <p><strong>GitHub :</strong> <a href="https://github.com/algothmog" target="_blank" rel="noopener">github.com/algothmog</a></p>
+            <p><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">linkedin.com/in/alexian-pecher-3589b3445</a></p>
+            <p><strong>CV :</strong> <a href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">Télécharger le CV (PDF)</a></p>
           </div>
         </div>
       </div>
