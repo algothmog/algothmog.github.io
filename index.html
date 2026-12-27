@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexian PÊCHER — Étudiant B.U.T. GEII | Robotique &amp; Systèmes Embarqués</title>
+  <meta name="description" content="Portfolio d'Alexian PÊCHER, étudiant en B.U.T. GEII à l'IUT de Poitiers. Recherche d'une alternance de 2 ans dès septembre 2027 en robotique, systèmes embarqués, R&D automobile ou automatisme industriel.">
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-alt: #111827;
+      --surface: #162033;
+      --surface-hover: #1c2942;
+      --border: #26354d;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --green: #34d399;
+      --max-w: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 17, 32, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #ffffff;
+      letter-spacing: 0.3px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    /* Main container */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    section {
+      padding: 3.5rem 0 1rem;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 0.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      background: var(--accent);
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      font-size: 0.96rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: 3.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.15;
+      margin-bottom: 0.7rem;
+    }
+
+    .hero .subtitle {
+      font-size: 1.15rem;
+      color: #cbd5e1;
+      max-width: 780px;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #ffffff;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #0b1120;
+      border-color: var(--accent);
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+      border-color: #7dd3fc;
+      color: #0b1120;
+    }
+
+    /* Grid cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      color: #ffffff;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .card-meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .card p, .card li {
+      font-size: 0.92rem;
+      color: #cbd5e1;
+    }
+
+    .card ul {
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: auto;
+      padding-top: 0.4rem;
+    }
+
+    .chip {
+      font-size: 0.78rem;
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 0.2rem 0.55rem;
+      border-radius: 5px;
+    }
+
+    /* Timeline list */
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 3rem;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      section {
+        padding-top: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand">Alexian <span>PÊCHER</span></div>
+      <nav>
+        <a href="#projets">Projets</a>
+        <a href="#competences">Compétences</a>
+        <a href="#formation">Formation</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        Recherche alternance (apprentissage) 2 ans — Septembre 2027
+      </div>
+      <h1>Alexian PÊCHER</h1>
+      <p class="subtitle">
+        Étudiant en 1re année de <strong>B.U.T. Génie Électrique et Informatique Industrielle (GEII)</strong> à l'IUT de Poitiers.
+        Orientation terrain en <strong>robotique, systèmes embarqués, R&amp;D / essais automobiles et automatisme industriel</strong>.
+      </p>
+      <div class="hero-meta">
+        <span>Poitiers, France</span>
+        <span>·</span>
+        <span>Permis B + véhicule personnel</span>
+        <span>·</span>
+        <span>Projet professionnel : Ingénieur robotique / systèmes embarqués / R&amp;D automobile</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">Télécharger mon CV (PDF)</a>
+        <a class="btn" href="https://github.com/algothmog" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:alexian.pecher@etu.univ-poitiers.fr">Me contacter</a>
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2 class="section-title">Projets Techniques &amp; Académiques</h2>
+      <p class="section-sub">Réalisations en cours à l'IUT de Poitiers et Situations d'Apprentissage et d'Évaluation (SAÉ).</p>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-head">
+            <h3>Drone FPV de tracking autonome</h3>
+            <span class="badge">En cours · Avril 2027</span>
+          </div>
+          <div class="card-meta">Projet encadré IUT de Poitiers (2 équipes de 3)</div>
+          <ul>
+            <li>Réutilisation d'un châssis carbone 5" et de composants existants.</li>
+            <li>Modélisation et impression 3D des supports embarqués pour Raspberry Pi 4.</li>
+            <li>Vision par ordinateur (modèle YOLO en Python), télémétrie et communication série UART avec le contrôleur SpeedyBee (Betaflight) pour le suivi de cible.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Raspberry Pi 4</span>
+            <span class="chip">Python / YOLO</span>
+            <span class="chip">UART</span>
+            <span class="chip">Betaflight</span>
+            <span class="chip">Impression 3D</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Caisse à savon de compétition — FCAS</h3>
+            <span class="badge">En cours</span>
+          </div>
+          <div class="card-meta">Sous convention IUT de Poitiers (équipe de 3)</div>
+          <ul>
+            <li>Conception et fabrication par soudure à l'arc d'un châssis tubulaire en acier sur mesure pour une compétition inter-universités et lycées.</li>
+            <li>Intégration de composants automobiles récupérés, pièces imprimées en 3D et éclairage LED.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">Soudure à l'arc</span>
+            <span class="chip">Châssis acier</span>
+            <span class="chip">Impression 3D</span>
+            <span class="chip">Éclairage LED</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>Kart électrique — Enedis EV Challenge</h3>
+            <span class="badge">En cours</span>
+          </div>
+          <div class="card-meta">Équipe IUT de Poitiers</div>
+          <ul>
+            <li>Préparation d'un kart électrique (moteur 12 kW / batterie 9 kW) pour une course d'endurance à Limoges.</li>
+            <li>Participation aux essais au banc de puissance et sur piste.</li>
+          </ul>
+          <div class="chip-row">
+            <span class="chip">12 kW / 9 kW</span>
+            <span class="chip">Banc de puissance</span>
+            <span class="chip">Essais piste</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top: 1.2rem;">
+        <article class="card">
+          <div class="card-head">
+            <h3>SAÉ 11 — Carte électronique commandée par relais</h3>
+            <span class="badge">2026</span>
+          </div>
+          <div class="card-meta">IUT de Poitiers · B.U.T. GEII 1re année</div>
+          <p>Conception des schémas, création d'empreintes et routage complet d'une carte électronique double face commandée par relais sous Altium Designer.</p>
+          <div class="chip-row">
+            <span class="chip">Altium Designer</span>
+            <span class="chip">PCB double face</span>
+            <span class="chip">Empreintes</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>SAÉ 13 — Mesures sur armoire industrielle Habilis 2</h3>
+            <span class="badge">2026</span>
+          </div>
+          <div class="card-meta">IUT de Poitiers · B.U.T. GEII 1re année</div>
+          <p>Vérifications, tests, mesures et diagnostics électriques sur armoire industrielle Habilis 2 (multimètre, ohmmètre, oscilloscope) avec application des normes NF C 15-100 et NF C 18-510.</p>
+          <div class="chip-row">
+            <span class="chip">Habilis 2</span>
+            <span class="chip">Oscilloscope</span>
+            <span class="chip">NF C 15-100</span>
+            <span class="chip">NF C 18-510</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2 class="section-title">Compétences Techniques</h2>
+      <p class="section-sub">Socle B.U.T. GEII (Concevoir, Vérifier, Maintenir, Implanter / Intégrer) et savoir-faire atelier.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Programmation &amp; Systèmes Embarqués</h3>
+          <ul>
+            <li><strong>Langages :</strong> C, C++, Python (pratique approfondie en cours et sur projets).</li>
+            <li><strong>Raspberry Pi 4 :</strong> scripts embarqués, vision par ordinateur (YOLO), communication série (UART).</li>
+            <li><strong>Systèmes de vol :</strong> configuration et paramétrage de contrôleurs sous Betaflight (SpeedyBee).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Électronique &amp; CAO</h3>
+          <ul>
+            <li><strong>Routage PCB :</strong> schémas électroniques, création d'empreintes et routage double face sous Altium Designer.</li>
+            <li><strong>Bases :</strong> électronique analogique, numérique et logique.</li>
+            <li><strong>Câblage :</strong> soudure de composants électroniques (brasage traversant, cartes et faisceaux).</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Électrotechnique, Énergie &amp; Automatisme</h3>
+          <ul>
+            <li><strong>Réseaux électriques :</strong> systèmes monophasés et triphasés sinusoïdaux.</li>
+            <li><strong>Diagnostics &amp; sécurité :</strong> tests et mesures sur armoires industrielles (multimètre, ohmmètre, oscilloscope), normes NF C 15-100 et NF C 18-510.</li>
+            <li><strong>Habilitation électrique :</strong> formation à l'habilitation <strong>B1V</strong> (habilitable).</li>
+            <li><strong>Automatisme industriel</strong> <em>(en cours d'acquisition)</em> : notions de commande, diagnostic et maintenance d'équipements automatisés.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Fabrication, Prototypage &amp; Atelier</h3>
+          <ul>
+            <li><strong>Impression 3D (100 % autodidacte) :</strong> maîtrise des imprimantes 3D FDM et résine (réglages, maintenance, dépannage).</li>
+            <li><strong>Modélisation 3D :</strong> conception de pièces fonctionnelles et supports sur mesure (porte-à-faux, tolérances, assemblage).</li>
+            <li><strong>Travail du métal :</strong> soudure à l'arc (assemblage de châssis tubulaires en acier).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="formation">
+      <h2 class="section-title">Formation &amp; Certifications</h2>
+      <p class="section-sub">Parcours académique et habilitations.</p>
+
+      <div class="timeline">
+        <div class="card">
+          <div class="card-head">
+            <h3>B.U.T. Génie Électrique et Informatique Industrielle (GEII)</h3>
+            <span class="badge">2026 – 2029 (1re année)</span>
+          </div>
+          <div class="card-meta">IUT de Poitiers — Université de Poitiers</div>
+          <p>Formation polyvalente structurée autour de 4 blocs de compétences : Concevoir, Vérifier, Maintenir et Implanter / Intégrer des systèmes électriques, électroniques et automatisés.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Baccalauréat Général</h3>
+            <span class="badge">2026</span>
+          </div>
+          <div class="card-meta">Lycée Gustave Eiffel, Bordeaux</div>
+          <p>Spécialités Mathématiques et Physique-Chimie · Options Maths Expertes et Section Européenne Mathématiques · Distinction : 1er Prix Régional au Rallye Mathématique (classe de Seconde).</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Certifications, Habilitations &amp; Langues</h3>
+          </div>
+          <ul>
+            <li><strong>Habilitation électrique B1V :</strong> habilitable (formation suivie dans le cadre du B.U.T. 1).</li>
+            <li><strong>PSC1 :</strong> Prévention et Secours Civiques de niveau 1.</li>
+            <li><strong>BAFA :</strong> formation théorique UCPA en internat (approfondissement neige et glisse).</li>
+            <li><strong>Langues :</strong> Français (langue maternelle), Anglais (niveau B2 — Section Européenne).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences">
+      <h2 class="section-title">Expériences, Engagements &amp; Centres d'intérêt</h2>
+      <p class="section-sub">Expériences de terrain, encadrement et activités extra-académiques.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h3>Animateur BAFA</h3>
+            <span class="badge">2026</span>
+          </div>
+          <div class="card-meta">Centre du Cabri (Pyrénées), UCPA Montalivet, ALSH Villenave-d'Ornon</div>
+          <ul>
+            <li>Stage pratique + été 2026 : encadrement d'enfants et d'adolescents (7 à 15 ans), responsabilité 24h/24 en séjour.</li>
+            <li>Organisation, planning, logistique, sécurité (bivouac, activités extérieures) et gestion des imprévus.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>Stage d'observation (3e) &amp; Engagement</h3>
+            <span class="badge">2023 / En cours</span>
+          </div>
+          <div class="card-meta">Équipe de robotique autonome RHOBAN · Sapeurs-pompiers Saint-Éloi</div>
+          <ul>
+            <li><strong>RHOBAN (2023) :</strong> découverte de la recherche en robotique autonome (déclic pour le projet professionnel).</li>
+            <li><strong>Engagement citoyen :</strong> candidat sapeur-pompier volontaire (Centre de secours de Saint-Éloi, Poitiers).</li>
+            <li><strong>Centres d'intérêt :</strong> handball (12 ans en club), sport automobile (karting, rallye), making / impression 3D, mathématiques et physique.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Ouvert aux échanges avec des ingénieurs, responsables techniques et recruteurs pour une alternance à partir de septembre 2027.</p>
+
+      <div class="card">
+        <div class="grid-2">
+          <div>
+            <p><strong>Email universitaire :</strong> <a href="mailto:alexian.pecher@etu.univ-poitiers.fr">alexian.pecher@etu.univ-poitiers.fr</a></p>
+            <p><strong>Email personnel :</strong> <a href="mailto:alexian.pecher@gmail.com">alexian.pecher@gmail.com</a></p>
+            <p><strong>Téléphone :</strong> 07 68 66 36 50</p>
+          </div>
+          <div>
+            <p><strong>Localisation :</strong> 76B rue de la Gibauderie, 86000 Poitiers</p>
+            <p><strong>Mobilité :</strong> Permis B + véhicule personnel</p>
+            <p><strong>Liens :</strong> <a href="https://github.com/algothmog" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/alexian-pecher-3589b3445/" target="_blank" rel="noopener">LinkedIn</a> · <a href="./CV_Alexian_Pecher.pdf" target="_blank" rel="noopener">CV (PDF)</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Alexian PÊCHER · B.U.T. GEII — IUT de Poitiers · Portfolio statique hébergé sur GitHub Pages
+  </footer>
+</body>
+</html>
